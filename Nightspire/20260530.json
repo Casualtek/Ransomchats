@@ -1,0 +1,495 @@
+{
+    "chat_id": "20260530",
+    "messages": [
+        {
+            "party": "Victim",
+            "content": "Hello. This is IT manager. We received your ransom note. Systems are down, files encrypted. We need the decrypt key to recover. Can we discuss?",
+            "timestamp": "2026-05-30"
+        },
+        {
+            "party": "Nightspire",
+            "content": "Send UUID first.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "[redacted] Is it right?",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Hi. Welcome. Ransom for full decryptor + master key + data deletion guarantee: $330,000.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "We exfiltrated 1.8 TB: CAD models, proprietary algorithms, client project specs, contracts. Pay within 5 days or publish starts.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "$330,000? That's enormous. We're a mid-size engineering company. This would devastate us.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "We know your size from internal docs. You are not small. $330,000 is fair for the risk we took.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Still way too high. What's your realistic bottom line? We need to consult internally.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "No bottom line yet. But if you delay, price increases. Tomorrow it becomes $346,500 (+5%). Better act fast.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Understood. We'll get back soon.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Any update?",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Still quiet? Timer ticking. 72 hours left before first leak batch.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Ignoring us again? Fine. We warned. Price now $355,000 as promised.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "More silence = more price + data release.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We saw the leak. Clients are furious – one already threatened to pull contract. This is catastrophic for our reputation and IP.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Please pause further publishing. We're ready to negotiate seriously now.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Finally awake. Leak paused temporarily. But damage done – your delay cost you.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "New demand: $320,000. Pay quick or resume full dump.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "The leaked samples are already hurting bids. We lost credibility.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We can do proof first? Decrypt 4 files to confirm tool works.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Ok. Send 4 samples. Max 10MB each. Using gofile.io and share the link.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "This is the link. https://gofile.io/[redacted]",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Received. Wait a mins.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Here – 4 files decrypted perfectly. Check them. Universal tool, no issues. https://gofile.io/[redacted]",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Thank you. Files open fine, no corruption. We trust it works now.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Before we finalize, send us the full file list you claim to have exfiltrated. We need to verify what data is involved.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Here is the file list. https://gofile.io/[redacted]",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We are checking the list against our internal records. Give us a moment.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "The list matches our project folders and client specs. This confirms the scope. Now let's discuss the final price.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "$320,000. Take it or we resume the dump.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Still crippling. Board emergency meeting – insurance covers partial, but max we can gather is $200,000 from all sources.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "$200,000??? After your silence leaked our proof? No way. Competitors would pay more for your designs.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "The ongoing leak risk is worse than price. Clients calling non-stop. We push to $200,000. Fast payment if you accept – within 24 hours.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Low after your games. But... $260,000 final offer. Take or full client list + code repos next.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "That amount pushes us to the edge, but better than total collapse.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We counter $250,000. Absolute max – pay immediately, NDA, no further leaks.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Ok. $250,000 accepted. Your delay cost you higher than if you'd responded early.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "After long and difficult internal discussions, we have decided to accept your offer of USD 250,000. It was not an easy decision for us.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "However, we would like to confirm the six terms we discussed one more time. 1. Provide decryption keys and tools for Windows, Linux, and ESXi. 2. Permanently delete all exfiltrated data and related information, and provide the blockchain-verified deletion logs you mentioned. 3. Explain how you accessed our network and provide information about the vulnerabilities involved. We would also like to receive this information in a security report.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Guarantee that there will be no further attacks against our company. 5. Check for any existing backdoors and remove them if found. 6. Confirm that the agreed payment of USD 250,000 will be the final amount and that no additional payment will be required afterward.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "After the payment is done, we will carry out the six terms. Make a payment of $250,000 by the 17th.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We hope you can assist us throughout the process until all of our files are fully decrypted. We would also like to confirm whether the security report has already been prepared. If it is ready, we would appreciate a screenshot as proof. Otherwise, please make sure it is completed and ready for verification before Tuesday's payment.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "We will provide assistance throughout the entire decryption process. Also we'll provide the report about the intrusion path and security tips in your network infrastructure on Tuesday after payment.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We would also like to suggest a payment process. First, we will send half of the agreed amount, and you will provide the decryption keys, tools, and security report. Once we receive them and confirm that the decryption works properly, we will send the remaining half. You will then provide proof that all exfiltrated data has been permanently deleted and fulfill the other commitments we agreed on earlier. Would this arrangement work for you?",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Once you have deposited 50% of the total payment, we will provide you with the tool file—secured in a password-protected archive—along with a security report.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "You will then be able to download the tool file from the service platform and extract its contents using the strong password we provide. Please note, however, that we cannot release the password or provide full decryption services until the total payment (100%) has been received.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Okay. Although the price of Bitcoin may fluctuate, we will send a total of 3.8 BTC.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "No, you have to send an amount equivalent to $250,000 based on the price at that time. At current rates, that is 3.88 BTC.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "okay.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We'll get back to you once everything is ready on our end. We'll see you on Tuesday at 2: 00 PM. Please make sure everything is prepared on your side as well.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Got it.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Hi, we're back. We plan to begin the payment process today at 1: 30 PM KST. Before we proceed, we would like to clarify two points.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Currently, our Windows-based bare-metal server is unable to boot because certain critical files under the System32 directory have been encrypted. Before receiving the decryption tool, we would like to request a preliminary test on the affected sample files to verify that they can be successfully decrypted. Additionally, in the event that the decryption process does not run smoothly after receiving the tool, could you please confirm if you would be able to provide technical support?",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Yes, you can test it, and we will provide support during the decryption process.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "[test archive sent]",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Wait a moment.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "[decrypted archive sent]",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Here is the file.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "If you are ready, we will send you the wallet address.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We are currently validating the files you provided and will follow up once the verification is complete. In the meantime, please review the following payment and resolution procedure:",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "The total payment is 3.85 BTC. We will first transfer 0.01 BTC as a test transfer. Once you confirm receipt, we will send 1.92 BTC, which is the remaining amount of the first installment after deducting the test transfer amount. After the first payment, you will provide a password-protected archive containing the decryption keys and tools for Windows, Linux, and ESXi, along with the security report.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Once we receive the archive and the security report, we will send the remaining 1.92 BTC for the second installment. Once you confirm receipt of the final payment, you will provide the password to open the archive so we can access the decryption keys and tools.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Got it.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "After the final payment, we also expect the following commitments to be fulfilled: 1. Permanently delete all exfiltrated data, related information, and any remaining copies. 2. Provide the blockchain-verified deletion logs you mentioned as proof of deletion. 3. Check for any existing backdoors and remove them if found. 4. Honor your commitment not to attack our company again or disclose, recover, or misuse any of our data. 5. Ensure that no additional payment will be required.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Yes, we confirm.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Send us the BTC wallet address for the payment. Let us know once you are ready.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Okay, wait a min.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "[wallet address provided]",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Here is our wallet address. Send a test amount first. Once that has been confirmed, you may proceed to send the first installment of 1.92 BTC.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We will proceed with the test transfer. We will let you know when we are ready.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "After sending the test amount, let us know.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "The test transfer is now in progress. It should arrive in your wallet shortly.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Did you make a transaction or are you doing it?",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "It is currently in progress. We will notify you once the transaction is sent.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "[no message content]",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "We have prepared a security report in PDF format. You will receive it once the first transaction is completed.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Noted",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Working on it?",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We have sent 0.01 BTC as the test transfer. Could you confirm receipt? We will send the remaining 1.92 BTC for the first payment now.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Yes, We have confirmed. Please send the remaining balance.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "The first payment has been completed. Could you confirm receipt?",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "It is currently pending. We will send the file once we have checked it.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "[decryptor archive sent]",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "[security incident report archive sent]",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "We are currently awaiting the second payment.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Have you checked the files we sent?",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We have received the password-protected archive and the security report. We will now send the remaining 1.92 BTC to the same wallet.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Yes, waiting.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "The second payment is currently pending. Once the payment is confirmed, we will provide all the services you have requested.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "We have sent 1.92 BTC as the final installment. Please confirm receipt and provide the password for the archive so we can access the decryption keys and tools. We also expect the following commitments to be fulfilled as agreed:",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Yes, got it.",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "",
+            "timestamp": ""
+        },
+        {
+            "party": "Victim",
+            "content": "Permanently delete all exfiltrated data, related information, and any remaining copies. 2. Provide the blockchain-verified deletion logs you mentioned as proof of deletion. 3. Check for any existing backdoors and remove them if found. 4. Honor your commitment not to attack our company again or disclose, recover, or misuse any of our data. 5. Confirm that no additional payment will be requested or required.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Please wait until it is confirmed.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "[deleted files archive sent]",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "The second payment is still in a pending state. It is taking a very long time, so we have to wait until the payment is confirmed.",
+            "timestamp": ""
+        },
+        {
+            "party": "Nightspire",
+            "content": "Confirmed.",
+            "timestamp": ""
+        }
+    ]
+}
